@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LHR16 TMV - 6 monthly inspection</title>
+<meta name="claude:search" content="Mobile six-monthly inspection checksheet for thermostatic mixing valves (TMV) across basement, ground and upper floors. Engineers record set, supply and outlet temperatures, run failsafe and condition checks, rate each valve green, amber or red, add before and after photos, and see a live summary. Blue header with logo, floor selector, signature pad.">
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--tx:#1b1f24;--mu:#667085;--bd:#d9dde3;--g:#1f9d55;--a:#e8a010;--r:#d93636;--pr:#0b3d91;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161a;--card:#1e2126;--tx:#eceef1;--mu:#9aa3af;--bd:#343a42;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161a;--card:#1e2126;--tx:#eceef1;--mu:#9aa3af;--bd:#343a42;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:var(--pr);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17px;margin:0}header img{height:40px;background:#fff;border-radius:8px;padding:2px 6px}
+main{max-width:720px;margin:0 auto;padding:12px}
+section{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:12px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--mu);margin:0 0 10px}
+label{display:block;font-size:12px;color:var(--mu);margin:8px 0 3px}
+input,textarea{width:100%;font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:9px}
+textarea{min-height:52px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.stat{border-radius:10px;padding:8px 2px;background:var(--bg);border:1px solid var(--bd)}
+.stat b{display:block;font-size:22px}.stat span{font-size:11px;color:var(--mu)}
+.stat.g b{color:var(--g)}.stat.a b{color:var(--a)}.stat.r b{color:var(--r)}
+.bar{height:8px;border-radius:4px;background:var(--bd);margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--g);width:0}
+#issues .it{border-left:5px solid;padding:6px 10px;margin-top:8px;background:var(--bg);border-radius:6px;font-size:14px}
+.it.a{border-color:var(--a)}.it.r{border-color:var(--r)}.it small{color:var(--mu);display:block}
+.none{color:var(--mu);font-size:14px;margin:10px 0 0}
+.fl{font-weight:700;margin:14px 0 6px;display:flex;justify-content:space-between;align-items:center}
+.fl button{font-size:12px;padding:5px 10px}
+.ent{border:1px solid var(--bd);border-radius:10px;padding:10px;margin-bottom:8px;background:var(--card)}
+.ent.g{border-left:6px solid var(--g)}.ent.a{border-left:6px solid var(--a)}.ent.r{border-left:6px solid var(--r)}
+.rag{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+.rag button{border:2px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:8px;padding:8px 2px;font-size:12px;font-weight:600;line-height:1.2}
+.rag button small{display:block;font-weight:400;font-size:10px;color:var(--mu)}
+.rag .g.on{background:var(--g);border-color:var(--g);color:#fff}.rag .a.on{background:var(--a);border-color:var(--a);color:#000}.rag .r.on{background:var(--r);border-color:var(--r);color:#fff}
+.rag .on small{color:inherit}
+button{font:inherit;cursor:pointer}
+.btn{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;padding:8px 12px}
+.btn.p{background:var(--pr);border-color:var(--pr);color:#fff;font-weight:600}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.slot{border:1px solid var(--bd);border-radius:10px;overflow:hidden;background:var(--bg)}
+.slot h3{margin:0;padding:6px 8px;font-size:12px;display:flex;justify-content:space-between;align-items:center}
+.slot h3 small{font-weight:400;color:var(--mu);font-size:10px}
+.slot.b h3{background:var(--a);color:#000}.slot.a h3{background:var(--g);color:#fff}
+.slot .im{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;color:var(--mu);font-size:12px;text-align:center;padding:4px}
+.slot img{width:100%;height:100%;object-fit:cover;display:block}
+.slot .bt{display:flex;gap:4px;padding:6px}
+.slot .bt label,.slot .bt button{flex:1;text-align:center;font-size:12px;padding:6px 4px;margin:0;color:var(--tx)}
+.slot input{display:none}
+.row3{display:grid;grid-template-columns:2fr 1fr;gap:8px}.row3.t4{grid-template-columns:repeat(4,1fr);margin-top:2px}
+select{width:100%;font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:9px}
+.pf{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--bd);font-size:13px}
+.pf>div{display:flex;gap:4px;flex:none}.pf button{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:6px;padding:6px 9px;font-size:12px;font-weight:600}
+.pf .p.on{background:var(--g);border-color:var(--g);color:#fff}.pf .f.on{background:var(--r);border-color:var(--r);color:#fff}.pf .n.on{background:var(--mu);border-color:var(--mu);color:#fff}
+.hint{font-size:12px;margin:8px 0}
+canvas{width:100%;height:130px;background:var(--bg);border:1px dashed var(--mu);border-radius:8px;touch-action:none}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.del{color:var(--r);float:right;border:0;background:none;font-size:12px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:8px 12px;max-width:720px;margin:0 auto;border-bottom:1px solid var(--bd)}nav button{flex:none;min-width:46px;border:2px solid var(--bd);background:var(--card);color:var(--tx);border-radius:18px;padding:6px 12px;font-size:13px;font-weight:600;position:relative}nav button.on{background:var(--pr);border-color:var(--pr);color:#fff}nav button i{position:absolute;top:-3px;right:-3px;width:10px;height:10px;border-radius:50%;border:2px solid var(--bg)}.pn{display:flex;gap:8px;margin-top:10px}.pn button{flex:1}.sel{padding:6px;margin-bottom:6px;display:flex;gap:6px;overflow-x:auto}
+#rep{display:none}
+.sv{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.sv .btn{flex:1;text-align:center;min-width:130px}
+#svs{font-size:12px;color:var(--mu);margin-top:6px}#svs.bad{color:var(--r);font-weight:600}
+.rt{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:10px}.rt th,.rt td{border:1px solid var(--bd);padding:4px 6px;text-align:left;vertical-align:top}
+.rt img{width:110px;height:82px;object-fit:cover;margin-right:4px}.rt .g{color:var(--g)}.rt .a{color:var(--a)}.rt .r{color:var(--r)}
+@media print{nav,#fsec,#svsec{display:none!important}#rep{display:block}.rt{break-inside:auto}.rt tr{break-inside:avoid}
+header,.stat,.bar i,.rt img{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+header~main .noprint,.acts,.rag button:not(.on),.del,.fl button,.slot .bt{display:none!important}body{background:#fff}.ent{break-inside:avoid}}
+</style></head><body>
+<header><h1>LHR16 TMV - 6 monthly inspection</h1><img alt="JLL" src="data:image/jpeg;base64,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"></header>
+<main>
+<nav id="nav" class="noprint"></nav>
+<section><h2>Details</h2>
+<label>Work order no.</label><input id="wo" placeholder="e.g. WO-123456">
+<div class="row"><div><label>Date</label><input id="dt" type="date"></div><div><label>Engineer name</label><input id="en" placeholder="Full name"></div></div>
+<label>Site</label><div style="font-weight:700;padding:9px 0">1 Principal Place</div>
+</section>
+
+<section><h2>Summary</h2>
+<div class="stats">
+<div class="stat"><b id="sDone">0</b><span>Inspected</span></div>
+<div class="stat g"><b id="sG">0</b><span>Green</span></div>
+<div class="stat a"><b id="sA">0</b><span>Amber</span></div>
+<div class="stat r"><b id="sR">0</b><span>Red</span></div></div>
+<div class="bar"><i id="pb"></i></div>
+<div style="font-size:12px;color:var(--mu);margin-top:4px" id="pt"></div>
+<div id="issues"></div>
+</section>
+
+<section id="fsec"><h2 id="ft">Inspection</h2>
+<div style="font-size:12px;color:var(--mu)"><b style="color:var(--g)">Green</b> all tests passed &middot; <b style="color:var(--a)">Amber</b> minor defect, needs attention &middot; <b style="color:var(--r)">Red</b> failed test, urgent attention</div>
+<div id="floors"></div><div class="pn noprint"><button class="btn" id="pv">&larr; Previous floor</button><button class="btn p" id="nx">Next floor &rarr;</button></div>
+</section>
+
+<section id="svsec"><h2>Save your work</h2>
+<div style="font-size:13px;color:var(--mu);margin-bottom:8px">Work saves automatically on this device as you go. To be safe, download a backup file at the end of each day. You can load it later, even on another device.</div>
+<div class="sv"><button class="btn p" id="bk">Download backup</button><label class="btn" style="margin:0;color:var(--tx)">Load backup<input type="file" accept=".json,application/json" id="ld" style="display:none"></label></div>
+<div id="svs"></div></section>
+<section><h2>Completed by</h2>
+<canvas id="sig"></canvas>
+<div class="acts"><button class="btn" id="clr">Clear signature</button></div>
+</section>
+<div id="rep"></div>
+<div class="acts" style="padding-bottom:20px"><button class="btn p" id="pdf">Convert to PDF</button><button class="btn" id="rst">Reset to New</button></div>
+</main>
+<script>
+var FL=["Basement 2","Basement 1","Ground"];for(var i=1;i<=16;i++)FL.push("Floor "+i);
+var LB={g:["Green","Pass"],a:["Amber","Attention"],r:["Red","Urgent"]};
+var S={wo:"",dt:"",en:"",e:[]},CUR=0,SHORT=function(f){return f==="Basement 2"?"B2":f==="Basement 1"?"B1":f==="Ground"?"G":f.slice(6)};
+var $=function(i){return document.getElementById(i)};
+function save(){var m=$("svs");try{localStorage.setItem("tmv",JSON.stringify(S));if(m){m.className="";m.textContent="Saved on this device at "+new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})}}catch(x){if(m){m.className="bad";m.textContent="Could not save on this device. Download a backup now."}}}
+function load(){try{var v=localStorage.getItem("tmv");if(v)S=JSON.parse(v)}catch(x){}}
+function blank(f){return{f:f,d:"",st:"",th:"",tc:"",to:"",fc:"",fh:"",vis:"",str:"",iso:"",tag:"",s:"",n:"",p:"",q:""}}
+function init(){if(!S.e.length)FL.forEach(function(f){S.e.push(blank(f))})}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function slot(e,i,k,c,t,sub){
+ var v=e[k];
+ return '<div class="slot '+c+'"><h3>'+t+'<small>'+sub+'</small></h3><div class="im">'+(v?'<img src="'+v+'" alt="'+t+' photo">':'No photo yet')+'</div><div class="bt"><label class="btn">&#128247; '+(v?'Retake':'Take photo')+'<input type="file" accept="image/*" capture="environment" data-ph="'+i+'" data-fk="'+k+'"></label>'+(v?'<button class="btn" data-rp="'+i+'" data-fk="'+k+'">Remove</button>':'')+'</div></div>';
+}
+var CK=[["vis","Visual check: no leaks, damage or scale"],["str","Strainers / filters cleaned, check valves OK"],["iso","Isolation valves operate freely"],["tag","Valve ID / service label fitted and legible"]];
+function num(v){var n=parseFloat(v);return isNaN(n)?null:n}
+function assess(e){
+ var R=[],A=[],st=num(e.st),th=num(e.th),tc=num(e.tc),to=num(e.to);
+ if(e.fc==="f")R.push("Failsafe failed (cold supply isolated)");
+ if(e.fh==="f")R.push("Failsafe failed (hot supply isolated)");
+ if(to!==null&&to>44)R.push("Outlet "+to+"\u00b0C is above 44\u00b0C");
+ if(to!==null&&st!==null&&Math.abs(to-st)>=2)R.push("Outlet "+to+"\u00b0C has drifted "+(Math.round(Math.abs(to-st)*10)/10)+"\u00b0C from set "+st+"\u00b0C");
+ if(th!==null&&th<50)A.push("Hot supply "+th+"\u00b0C is below 50\u00b0C");
+ if(tc!==null&&tc>20)A.push("Cold supply "+tc+"\u00b0C is above 20\u00b0C");
+ if(th!==null&&st!==null&&th-st<10)A.push("Hot supply less than 10\u00b0C above set temperature");
+ CK.forEach(function(c){if(e[c[0]]==="f")A.push("Failed: "+c[1])});
+ return{r:R,a:A,lvl:R.length?"r":A.length?"a":""};
+}
+function hint(e){var a=assess(e),all=a.r.concat(a.a);
+ if(!all.length)return (e.to||e.fc||e.fh)?'<span style="color:var(--mu)">No issues found from readings entered.</span>':'';
+ return '<b style="color:var(--'+a.lvl+')">Suggested: '+(a.lvl==="r"?"Red":"Amber")+'</b><br>'+all.map(esc).join("<br>")}
+function pf(e,i,k,lab){
+ return '<div class="pf"><span>'+lab+'</span><div>'+[["p","Pass"],["f","Fail"],["n","N/A"]].map(function(o){return '<button class="'+o[0]+(e[k]===o[0]?' on':'')+'" data-ck="'+k+'" data-cv="'+o[0]+'" data-i="'+i+'">'+o[1]+'</button>'}).join("")+'</div></div>'}
+function nf(e,i,k,lab){return '<div><label>'+lab+'</label><input inputmode="decimal" data-k="'+k+'" data-i="'+i+'" placeholder="\u00b0C" value="'+esc(e[k])+'"></div>'}
+function render(){
+ var h="";
+ $("ft").textContent=FL[CUR];
+ FL.forEach(function(f){if(f!==FL[CUR])return;
+  h+='<div class="fl"><span>TMVs on '+f+'</span><button class="btn noprint" data-add="'+esc(f)+'">+ Add TMV</button></div>';
+  S.e.forEach(function(e,i){if(e.f!==f)return;
+   h+='<div class="ent '+e.s+'">'+(S.e.filter(function(x){return x.f===f}).length>1?'<button class="del" data-del="'+i+'">Remove</button>':'')+
+   '<label>TMV ref / location</label><input data-k="d" data-i="'+i+'" placeholder="e.g. WC 3, Shower 2" value="'+esc(e.d)+'">'+
+   '<div class="row3 t4">'+nf(e,i,"st","Set \u00b0C")+nf(e,i,"th","Hot in \u00b0C")+nf(e,i,"tc","Cold in \u00b0C")+nf(e,i,"to","Mixed out \u00b0C")+'</div>'+
+   pf(e,i,"fc","Failsafe: cold supply isolated, flow stops or max 120 ml/min")+pf(e,i,"fh","Failsafe: hot supply isolated, flow stops")+
+   CK.map(function(c){return pf(e,i,c[0],c[1])}).join("")+
+   '<div class="hint" id="h'+i+'">'+hint(e)+'</div>'+
+   '<div class="rag">'+["g","a","r"].map(function(k){return '<button class="'+k+(e.s===k?' on':'')+'" data-s="'+k+'" data-i="'+i+'">'+LB[k][0]+'<small>'+(k==="g"?"All tests passed":k==="a"?"Minor defect":"Failed / urgent")+'</small></button>'}).join("")+'</div>'+
+   (e.s&&e.s!=="g"?'<textarea data-k="n" data-i="'+i+'" placeholder="Describe the defect and action needed">'+esc(e.n)+'</textarea>':'')+
+   '<div class="ba">'+slot(e,i,"p","b","BEFORE","as found")+slot(e,i,"q","a","AFTER","after service")+'</div></div>';
+  });
+ });
+ $("floors").innerHTML=h;summary();nav();
+}
+function nav(){
+ var h="";FL.forEach(function(f,i){
+  var es=S.e.filter(function(e){return e.f===f}),col="";
+  if(es.some(function(e){return e.s==="r"}))col="var(--r)";else if(es.some(function(e){return e.s==="a"}))col="var(--a)";else if(es.length&&es.every(function(e){return e.s}))col="var(--g)";else if(es.some(function(e){return e.s}))col="var(--mu)";
+  h+='<button data-c="'+i+'" class="'+(i===CUR?"on":"")+'">'+SHORT(f)+(col?'<i style="background:'+col+'"></i>':'')+'</button>'});
+ $("nav").innerHTML=h;var b=$("nav").querySelector(".on");if(b&&b.scrollIntoView)try{$("nav").scrollLeft=b.offsetLeft-80}catch(x){}
+}
+function go(i){CUR=Math.max(0,Math.min(FL.length-1,i));render()}
+$("nav").addEventListener("click",function(e){var b=e.target.closest("button");if(b)go(+b.dataset.c)});
+$("pv").onclick=function(){go(CUR-1)};$("nx").onclick=function(){go(CUR+1)};
+function summary(){
+ var c={g:0,a:0,r:0},iss="";
+ S.e.forEach(function(e){if(e.s)c[e.s]++;});
+ var done=c.g+c.a+c.r;
+ $("sDone").textContent=done;$("sG").textContent=c.g;$("sA").textContent=c.a;$("sR").textContent=c.r;
+ var fd=FL.filter(function(f){return S.e.some(function(e){return e.f===f&&e.s})}).length;
+ $("pb").style.width=(fd/FL.length*100)+"%";$("pt").textContent=fd+" of "+FL.length+" floors inspected";
+ ["r","a"].forEach(function(k){S.e.forEach(function(e){if(e.s===k)iss+='<div class="it '+k+'"><b>'+e.f+'</b> &ndash; '+LB[k][0]+(k==="r"?" (urgent)":" (needs attention)")+'<small>'+esc(e.d||"TMV not specified")+(e.n?": "+esc(e.n):"")+(assess(e).r.concat(assess(e).a).map(function(x){return "<br>&bull; "+esc(x)}).join(""))+'</small></div>'})});
+ $("issues").innerHTML=iss?'<h2 style="margin-top:14px">Needs attention</h2>'+iss:'<p class="none">'+(done?"No defects reported.":"Issues will appear here.")+'</p>';
+}
+$("floors").addEventListener("click",function(ev){
+ var t=ev.target.closest("button,label");if(!t)return;
+ if(t.dataset.ck){var e2=S.e[t.dataset.i];e2[t.dataset.ck]=e2[t.dataset.ck]===t.dataset.cv?"":t.dataset.cv;save();render()}
+ else if(t.dataset.s){var e=S.e[t.dataset.i];e.s=e.s===t.dataset.s?"":t.dataset.s;save();render()}
+ else if(t.dataset.add){var f=t.dataset.add,last=0;S.e.forEach(function(x,i){if(x.f===f)last=i});S.e.splice(last+1,0,blank(f));save();render()}
+ else if(t.dataset.del){S.e.splice(t.dataset.del,1);save();render()}
+ else if(t.dataset.rp){S.e[t.dataset.rp][t.dataset.fk]="";save();render()}
+});
+$("floors").addEventListener("input",function(ev){var t=ev.target;if(t.dataset.k){S.e[t.dataset.i][t.dataset.k]=t.value;save();var hh=$("h"+t.dataset.i);if(hh)hh.innerHTML=hint(S.e[t.dataset.i]);summary()}});
+$("floors").addEventListener("change",function(ev){
+ var t=ev.target;if(t.tagName==="SELECT"){S.e[t.dataset.i][t.dataset.k]=t.value;save();return}if(t.dataset.ph===undefined||!t.files[0])return;
+ var i=t.dataset.ph,fk=t.dataset.fk,r=new FileReader();
+ r.onload=function(){var im=new Image();im.onload=function(){
+  var m=720,s=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement("canvas");
+  c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+  S.e[i][fk]=c.toDataURL("image/jpeg",.7);save();render()};im.src=r.result};
+ r.readAsDataURL(t.files[0]);
+});
+["wo","dt","en"].forEach(function(k){$(k).addEventListener("input",function(){S[k]=this.value;save()})});
+/* signature */
+var cv=$("sig"),cx,dr=false;
+function setup(){var r=cv.getBoundingClientRect();if(!r.width)return;cv.width=r.width*2;cv.height=r.height*2;cx=cv.getContext("2d");cx.scale(2,2);cx.lineWidth=2;cx.lineCap="round";cx.strokeStyle=getComputedStyle(document.body).color;if(S.sig){var im=new Image();im.onload=function(){cx.drawImage(im,0,0,r.width,r.height)};im.src=S.sig}}
+function pt(e){var r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+cv.addEventListener("pointerdown",function(e){dr=true;cv.setPointerCapture(e.pointerId);var p=pt(e);cx.beginPath();cx.moveTo(p[0],p[1])});
+cv.addEventListener("pointermove",function(e){if(!dr)return;var p=pt(e);cx.lineTo(p[0],p[1]);cx.stroke()});
+cv.addEventListener("pointerup",function(){dr=false;try{S.sig=cv.toDataURL("image/png")}catch(x){}save()});
+$("clr").onclick=function(){S.sig="";save();setup()};
+var NM={g:"Green - all tests passed",a:"Amber - needs attention",r:"Red - urgent"};
+function report(){
+ var h="<h2>Inspection results</h2>";
+ FL.forEach(function(f){
+  var es=S.e.filter(function(e){return e.f===f&&(e.s||e.d||e.n||e.p||e.q||e.to)});if(!es.length)return;
+  h+='<table class="rt"><tr><th colspan="3">'+f+'</th></tr>';
+  es.forEach(function(e){
+   h+='<tr><td style="width:24%">'+esc(e.d||"Valve not specified")+(e.st||e.th||e.tc||e.to?'<br><small>Set '+esc(e.st||"-")+' / Hot '+esc(e.th||"-")+' / Cold '+esc(e.tc||"-")+' / Out '+esc(e.to||"-")+' \u00b0C</small>':'')+'</td><td style="width:26%" class="'+e.s+'"><b>'+(e.s?NM[e.s]:"Not rated")+'</b>'+(e.n?'<br>'+esc(e.n):'')+assess(e).r.concat(assess(e).a).map(function(x){return '<br><small>'+esc(x)+'</small>'}).join('')+'</td><td>'+(e.p?'<img src="'+e.p+'" alt="Before">':'')+(e.q?'<img src="'+e.q+'" alt="After">':'')+((e.p||e.q)?'<br><small>'+(e.p?'Before':'')+(e.p&&e.q?' / ':'')+(e.q?'After':'')+'</small>':'')+'</td></tr>'});
+  h+='</table>'});
+ $("rep").innerHTML=h;
+}
+window.addEventListener("beforeprint",report);
+$("pdf").onclick=function(){report();window.print()};
+$("bk").onclick=function(){
+ try{var b=new Blob([JSON.stringify(S)],{type:"application/json"}),a=document.createElement("a");
+  a.href=URL.createObjectURL(b);a.download="LHR16-TMV-backup-"+(S.dt||"")+".json";document.body.appendChild(a);a.click();a.remove();
+  $("svs").className="";$("svs").textContent="Backup downloaded. Keep the file safe."}
+ catch(x){$("svs").className="bad";$("svs").textContent="Download not available here."}
+};
+$("ld").onchange=function(){var f=this.files[0];if(!f)return;var rd=new FileReader();
+ rd.onload=function(){try{var d=JSON.parse(rd.result);if(!d||!d.e)throw 0;if(!confirm("Replace what is on this device with the backup?"))return;S=d;CUR=0;init();save();fill();render();setup()}catch(x){$("svs").className="bad";$("svs").textContent="That file is not a valid backup."}};
+ rd.readAsText(f);this.value=""};
+$("rst").onclick=function(){if(!confirm("Clear everything and start a new inspection?"))return;S={wo:"",dt:"",en:"",e:[]};CUR=0;init();save();fill();render();setup()};
+function fill(){["wo","dt","en"].forEach(function(k){$(k).value=S[k]||""});if(!S.dt){S.dt=new Date().toISOString().slice(0,10);$("dt").value=S.dt}}
+load();init();fill();render();setup();
+</script></body></html>
